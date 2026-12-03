@@ -1,0 +1,89 @@
+{
+  "seed": 2026,
+  "scale": 1.0,
+  "numpy": "2.2.6",
+  "pandas": "2.3.2",
+  "duckdb": "1.5.6",
+  "tables": {
+    "regions": {
+      "rows": 5,
+      "sha256": "084e3c3342df5ce241a7bd0faaef012ae08c755c0079a373069573b936d70e5e"
+    },
+    "cities": {
+      "rows": 20,
+      "sha256": "4d8ff411acf880dc34dd56a74f04707e1d4ce72448a12c83a10c9f9845303b28"
+    },
+    "stores": {
+      "rows": 61,
+      "sha256": "79008e3fcd6cb56a51167e9574cfed0721b9bfdd3f5f2ccfc2417b2236ac1bd9"
+    },
+    "staff": {
+      "rows": 1177,
+      "sha256": "7a6b88b20afccb227a05180d227951e5da70f53c800a4e9a8d72479a8d5a94f2"
+    },
+    "products": {
+      "rows": 1958,
+      "sha256": "a71ce5669b1ebbd5bb57f95f518c84c5a6cca222af7179803dff7ed237cdcedb"
+    },
+    "customers": {
+      "rows": 51000,
+      "sha256": "5d9d105e4d69c536cb11651cd7cc1494e388de86b59e317b609c4ce2301e1a54"
+    },
+    "loyalty_memberships": {
+      "rows": 2027,
+      "sha256": "63e0a113efeefed093399fcfa6f3fd3fd3ee090e8aa353ee782d017156893231"
+    },
+    "orders": {
+      "rows": 977125,
+      "sha256": "38cf44699e4f78bd016eb90b8c93899a005a174b005f2ee70325a9a8d5290bda"
+    },
+    "order_items": {
+      "rows": 2556071,
+      "sha256": "8eda8a1cfb91e236724491610385fce6b5de415db932b5820b797270475b9317"
+    },
+    "deliveries": {
+      "rows": 460035,
+      "sha256": "c48e85044f79fd8039f52f7c0d6ed710e8fca7944506f373ddc3bd115bef9b6f"
+    },
+    "complaints": {
+      "rows": 26828,
+      "sha256": "b1e4ac228d0818b379f673be9485b86d02fd042bab09a2b5871c1d3497e1d0c8"
+    },
+    "returns": {
+      "rows": 104941,
+      "sha256": "8a4c453d5915fb1ecf0fee47187d61160daf8fc61168c499ea2ae14839c65be8"
+    },
+    "fraud_checks": {
+      "rows": 41053,
+      "sha256": "403c2327f24956d96bdc306dad7371d59a2168f72afc42f59e2129018ceb5d39"
+    },
+    "store_daily_footfall": {
+      "rows": 65803,
+      "sha256": "df1ed970265a7c8af22bb3dd275555ed910b099fa27b48b1b2f4b4d29f82f86d"
+    },
+    "campaigns": {
+      "rows": 6,
+      "sha256": "fdf4df9bfcfcdb77ee6fda255086e8e78d8c6dc275864b53eff7e5e33acc4bcd"
+    },
+    "campaign_regions": {
+      "rows": 24,
+      "sha256": "d4479d27a7b3daa8f7c1ed3ce56c33affdbbf150f7046ed54b84a9cc8704c3e3"
+    },
+    "survey_invitations": {
+      "rows": 10000,
+      "sha256": "2641e65f961671fcaca81fceb47b71d5ecd1039fe0d2f53d8ba9186d3e755b7c"
+    },
+    "survey_responses": {
+      "rows": 1668,
+      "sha256": "80e13791e4008262c6a955535e8bc43db73d0b3068cd42a766e337817e48af8b"
+    },
+    "experiments": {
+      "rows": 3,
+      "sha256": "10a157285c5251c39a5b6efcc5d95deb5128a2d6061d04a17bb1c4f661dd944a"
+    },
+    "experiment_sessions": {
+      "rows": 259543,
+      "sha256": "cb4670ad385cd8b158343f6b4119fc6de613c89537e698c369194550efd11303"
+    }
+  }
+}
