@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 def file_fingerprint(path):
-    """Row count and SHA-256 of a CSV file; line endings are normalised so Windows and Mac match."""
+    """Row count and SHA-256 of a CSV file; line endings are normalized so Windows and Mac match."""
     h = hashlib.sha256()
     lines = 0
     with open(path, "rb") as f:
