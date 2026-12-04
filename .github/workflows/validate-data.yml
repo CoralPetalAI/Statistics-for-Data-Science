@@ -16,8 +16,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # macos-15 (Apple Silicon) is pinned: macos-latest jobs sat in GitHub's queue and were cancelled
-        os: [ubuntu-latest, windows-latest, macos-15]
+        # macOS runs on the Intel image: GitHub's Apple Silicon runners (macos-latest, macos-15) never picked up
+        # our jobs (capacity limits). The sealed engine is plain bytecode, so the data is the same on both chips.
+        os: [ubuntu-latest, windows-latest, macos-15-intel]
         python: ["3.12"]
         include:
           - os: ubuntu-latest
