@@ -16,7 +16,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        # macos-15 (Apple Silicon) is pinned: macos-latest jobs sat in GitHub's queue and were cancelled
+        os: [ubuntu-latest, windows-latest, macos-15]
         python: ["3.12"]
         include:
           - os: ubuntu-latest
