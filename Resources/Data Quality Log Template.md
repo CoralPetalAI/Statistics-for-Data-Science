@@ -1,10 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../assets/coral-petal-ai-academy-dark.svg">
-    <img alt="Coral Petal AI Academy" src="../assets/coral-petal-ai-academy-light.svg" width="320">
-  </picture>
-</p>
-
 # Data-Quality Log
 
 > **How to use this template (Lesson 3.3.7).** Copy this file before you start cleaning. For Project 1, save it as
@@ -35,7 +28,7 @@ One row per issue. Start with the issues in your data memo (`notes/data_memo.md`
 
 ## Expected empty values
 
-Some cells are empty by design (Lesson 1.6.3 and the [data dictionary](../Resources/Data%20Dictionary.md)). List
+Some cells are empty by design (Lesson 1.6.3 and the [data dictionary](/Resources/Data%20Dictionary.md)). List
 the ones your analysis touches, so nobody "fixes" them by mistake.
 
 | # | Table.column | Why it's empty |

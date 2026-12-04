@@ -30,7 +30,7 @@ Where the data comes from, and the period it covers.
 ## 3. Tables and grain
 
 The tables you work with, and what one row is in each: the grain. The
-[data dictionary](../Resources/Data%20Dictionary.md) describes all 20 tables.
+[data dictionary](/Resources/Data%20Dictionary.md) describes all 20 tables.
 
 | # | Table | One row is | Rows | Notes |
 |---|---|---|---|---|
