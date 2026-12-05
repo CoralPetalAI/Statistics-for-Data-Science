@@ -167,7 +167,7 @@ Nexa-Mart-Data-Scripts/
     nexa/_engine/             the sealed data engine (one build per Python version)
     reference_manifest.json   expected checksums for seed 2026, scale 1.0
 Datasets/                     created by generate_data.py; all code reads from here (ignored by Git)
-Resources/                    Setup Guide, Data Dictionary and templates
+Resources/                    Program Guide, Engagement Brief, Setup Guide, Data Dictionary and templates
 ```
 
 You'll add these as you work through the lessons:
