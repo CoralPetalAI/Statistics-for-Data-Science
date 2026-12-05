@@ -1,5 +1,5 @@
 # Nexa Mart / Statistics for Data Science
-# Python 3.10 - 3.12
+# Python 3.12 (3.13 also works)
 # Versions are pinned on purpose: random-number output can change between NumPy/pandas
 # releases, so pinned versions + the same seed = identical data for every student.
 
