@@ -18,6 +18,9 @@ classmates' work and the solution walkthroughs.
 
 ## Quick start
 
+New to Python, Git or VS Code? The [Setup Guide](Resources/Setup%20Guide.md) ([PDF](Resources/Setup%20Guide.pdf))
+walks you through every step below on Windows and Mac, with fixes for the common errors.
+
 ### 1. Fork and clone this repository
 
 Fork [CoralPetalAI/Statistics-for-Data-Science](https://github.com/CoralPetalAI/Statistics-for-Data-Science)
@@ -54,7 +57,7 @@ Install `requirements.txt` exactly as given: the package versions are fixed so t
 python generate_data.py
 ```
 
-This takes about 10 seconds and about 1 GB of memory, and creates the folder **`Datasets`** with 20 CSV files
+This takes about a minute and about 1 GB of memory, and creates the folder **`Datasets`** with 20 CSV files
 (about 250 MB).
 
 ### 4. Check your data
@@ -164,6 +167,7 @@ Nexa-Mart-Data-Scripts/
     nexa/_engine/             the sealed data engine (one build per Python version)
     reference_manifest.json   expected checksums for seed 2026, scale 1.0
 Datasets/                     created by generate_data.py; all code reads from here (ignored by Git)
+Resources/                    Setup Guide, Data Dictionary and templates
 ```
 
 You'll add these as you work through the lessons:
