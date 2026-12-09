@@ -158,6 +158,8 @@ reading them in the code would spoil the investigation. Everything you need to w
 
 ```
 README.md                     this file
+Statistics for Data Science - Course Structure.pdf
+                              every course, module and lesson, with the quizzes, projects and final exam
 requirements.txt              pinned Python packages
 generate_data.py              step 3: generate the data
 validate_data.py              step 4: check the data
@@ -167,7 +169,7 @@ Nexa-Mart-Data-Scripts/
     nexa/_engine/             the sealed data engine (one build per Python version)
     reference_manifest.json   expected checksums for seed 2026, scale 1.0
 Datasets/                     created by generate_data.py; all code reads from here (ignored by Git)
-Resources/                    Program Guide, Engagement Brief, Setup Guide, Data Dictionary and templates
+Resources/                    Engagement Brief, Setup Guide, Data Dictionary and templates
 ```
 
 You'll add these as you work through the lessons:
