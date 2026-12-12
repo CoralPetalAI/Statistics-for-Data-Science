@@ -182,7 +182,7 @@ Your engagement starts with Module 1. By the time you meet Nexa Mart's leaders o
 
 1. Seen how the program works (Lesson 1.2).
 2. Set up your workspace, with the Setup Guide beside you (Lesson 1.3).
-3. Generated Nexa Mart's data and answered the CEO's first questions with SQL (Lesson 1.4).
+3. Generated Nexa Mart's data and pulled the CEO's first numbers with SQL (Lesson 1.4).
 4. Sharpened your Python and drawn your first charts (Lesson 1.5).
 
 Then, at the kick-off, the Head of Data walks you through how Nexa Mart's data fits together (Lesson 1.6).
